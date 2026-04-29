@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime 86 - Eighty Six</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #0d1117;
+            color: #e6edf3;
+        }
+
+        header {
+            background: linear-gradient(to right, #1f2937, #111827);
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            color: #f87171;
+        }
+
+        nav {
+            background-color: #111827;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #e6edf3;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #f87171;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        .card {
+            background-color: #161b22;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.5);
+        }
+
+        img {
+            width: 100%;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+
+        .music-control {
+            text-align: center;
+            margin: 15px;
+        }
+
+        button {
+            background-color: #f87171;
+            border: none;
+            padding: 10px 20px;
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: #ef4444;
+        }
+
+        #status {
+            display: block;
+            margin-top: 10px;
+            color: #9ca3af;
+        }
+
+        footer {
+            background-color: #111827;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- 🎵 Audio -->
+<audio id="bgMusic" loop>
+    <source src="https://www.image2url.com/r2/default/audio/1777420920672-8ced5d2a-6d11-4702-a2c9-86c3b43603f5.mp3" type="audio/mpeg">
+</audio>
+
+<header>
+    <h1>Anime 86 (Eighty-Six)</h1>
+    <p>Kisah perang, diskriminasi, dan perjuangan hidup</p>
+</header>
+
+<!-- 🎧 Kontrol Musik -->
+<div class="music-control">
+    <button onclick="toggleMusic()">▶️ Play</button>
+    <span id="status">Musik berhenti</span>
+</div>
+
+<nav>
+    <a href="#tentang">Tentang</a>
+    <a href="#karakter">Karakter</a>
+    <a href="#cerita">Cerita</a>
+</nav>
+
+<section id="tentang">
+    <div class="card">
+        <h2>Tentang Anime</h2>
+        <p>
+            <b>86 (Eighty-Six)</b> adalah anime tentang perang antara Republik San Magnolia
+            melawan Legion, di mana kelompok "86" dipaksa bertarung.
+        </p>
+    </div>
+</section>
+
+<section id="karakter">
+    <div class="card">
+        <h2>Karakter Utama</h2>
+
+        <h3>Shinei Nouzen</h3>
+        <img src="https://cdn.aceimg.com/d80906136.jpg">
+
+        <h3>Vladilena Milizé (Lena)</h3>
+        <img src="https://cdn.aceimg.com/cff8d5cab.jpg">
+    </div>
+</section>
+
+<section id="cerita">
+    <div class="card">
+        <h2>Cerita Singkat</h2>
+        <p>
+            Kisah perjuangan Shin dan Lena menghadapi dunia yang kejam dan diskriminatif.
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>Website Anime 86 | Dibuat dengan ❤️ oleh yan</p>
+</footer>
+
+<script>
+    const music = document.getElementById("bgMusic");
+    const statusText = document.getElementById("status");
+    const button = document.querySelector("button");
+
+    function toggleMusic() {
+        if (music.paused) {
+            music.play();
+            button.innerText = "⏸️ Pause";
+            statusText.innerText = "Musik sedang diputar...";
+        } else {
+            music.pause();
+            button.innerText = "▶️ Play";
+            statusText.innerText = "Musik berhenti";
+        }
+    }
+</script>
+
+</body>
+</html>
